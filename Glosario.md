@@ -75,3 +75,37 @@
 **Trunk-Based Development:** estrategia de cambios pequeños y frecuentes unidos rápido a la rama principal.
 
 **Workflow:** archivo YAML que define un pipeline en GitHub Actions.
+
+## Términos de la EA2
+
+**Análisis estático:** revisar el código sin ejecutarlo, buscando errores y malas prácticas. ESLint es una herramienta de análisis estático.
+
+**CRLF / LF:** caracteres invisibles de fin de línea. Windows usa CRLF (`␍` + salto) y Linux usa solo LF.
+
+**Cobertura (coverage):** porcentaje del código que se ejecuta durante las pruebas.
+
+**describe / it / expect:** en Jest, `describe` agrupa pruebas, `it` es una prueba y `expect` es la comprobación.
+
+**ESLint:** herramienta que revisa el estilo y la calidad del código JavaScript y TypeScript.
+
+**Flaky test (prueba inestable):** prueba que a veces pasa y a veces falla sin que el código cambie, por ejemplo por usar datos aleatorios.
+
+**.gitignore:** lista de archivos y carpetas que Git no debe guardar, como `node_modules` o `coverage`.
+
+**Jest:** herramienta para escribir y ejecutar pruebas en JavaScript y TypeScript.
+
+**Mock:** objeto falso que imita a uno real para poder probar una pieza por separado.
+
+**Mother Object:** patrón que fabrica datos de prueba, en vez de escribirlos a mano en cada prueba.
+
+**node_modules:** carpeta donde npm guarda las librerías del proyecto.
+
+**Node.js / npm:** Node ejecuta JavaScript fuera del navegador; npm instala sus librerías.
+
+**Prettier:** herramienta que da formato uniforme al código (comillas, punto y coma, espacios).
+
+**Refactorizar:** reescribir el código para mejorarlo, sin cambiar lo que hace.
+
+**Prueba unitaria:** prueba que revisa una pieza pequeña del código por separado.
+
+**Value Object:** objeto que representa un valor, como una edad o un nombre, y sabe compararse con otros.

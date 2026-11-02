@@ -1,6 +1,9 @@
-**AUY1102 · EA1**
+**AUY1102**
 
 - [Inicio](Home)
+
+**EA1**
+
 - [00 · Entregables del SDLC](00-Entregables-del-SDLC)
 - [01 · Preparación del entorno](01-Preparacion-del-entorno)
 - [02 · Fork y clonación](02-Fork-y-clonacion)
@@ -10,4 +13,12 @@
 - [06 · Semantic Versioning](06-Semantic-Versioning-y-merge)
 - [07 · Auditoría del historial](07-Auditoria-del-historial)
 - [08 · Estrategias de versionamiento](08-Estrategias-de-versionamiento)
+
+**EA2**
+
+- [09 · Pruebas unitarias](09-Pruebas-unitarias)
+- [10 · Cobertura y ESLint](10-Cobertura-y-analisis-estatico)
+
+**Referencia**
+
 - [Glosario](Glosario)

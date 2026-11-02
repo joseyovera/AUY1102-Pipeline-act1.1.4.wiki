@@ -1,10 +1,12 @@
 # AUY1102 – Ciclo de Vida del Software
 
-Bitácora paso a paso de las actividades prácticas de la **Experiencia de Aprendizaje 1 (EA1)**, trabajadas sobre un fork del repositorio [AUY1102-Pipeline](https://github.com/Fundacion-Instituto-Profesional-Duoc-UC/AUY1102-Pipeline) de Duoc UC.
+Bitácora paso a paso de las actividades prácticas de las **Experiencias de Aprendizaje 1 y 2 (EA1 y EA2)**, trabajadas sobre un fork del repositorio [AUY1102-Pipeline](https://github.com/Fundacion-Instituto-Profesional-Duoc-UC/AUY1102-Pipeline) de Duoc UC.
 
 **Autor:** José Yovera · Duoc UC
 
 ## Índice
+
+### EA1 · Ciclo de vida, Git y CI/CD
 
 0. [00 · Entregables del ciclo de vida del software](00-Entregables-del-SDLC) (actividad 1.1.2)
 1. [01 · Preparación del entorno](01-Preparacion-del-entorno)
@@ -15,7 +17,15 @@ Bitácora paso a paso de las actividades prácticas de la **Experiencia de Apren
 6. [06 · Semantic Versioning y merge](06-Semantic-Versioning-y-merge) (actividad 1.2.2)
 7. [07 · Auditoría del historial](07-Auditoria-del-historial) (actividad 1.3.2)
 8. [08 · Estrategias de versionamiento en la práctica](08-Estrategias-de-versionamiento) (actividad 1.4.2)
-9. [Glosario](Glosario)
+
+### EA2 · Calidad del software
+
+9. [09 · Pruebas unitarias con Jest](09-Pruebas-unitarias) (actividad 2.1.2)
+10. [10 · Cobertura y análisis estático](10-Cobertura-y-analisis-estatico) (actividad 2.1.4)
+
+### Referencia
+
+- [Glosario](Glosario)
 
 ## El flujo completo en una imagen
 
