@@ -22,6 +22,8 @@ Bitácora paso a paso de las actividades prácticas de las **Experiencias de Apr
 
 9. [09 · Pruebas unitarias con Jest](09-Pruebas-unitarias) (actividad 2.1.2)
 10. [10 · Cobertura y análisis estático](10-Cobertura-y-analisis-estatico) (actividad 2.1.4)
+11. [11 · TDD, BDD y ATDD](11-TDD-BDD-ATDD) (actividad 2.2.2)
+12. [12 · Seguridad del código](12-Seguridad-del-codigo) (actividad 2.2.4)
 
 ### Referencia
 

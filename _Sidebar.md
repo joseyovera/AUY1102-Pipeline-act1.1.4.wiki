@@ -18,6 +18,8 @@
 
 - [09 · Pruebas unitarias](09-Pruebas-unitarias)
 - [10 · Cobertura y ESLint](10-Cobertura-y-analisis-estatico)
+- [11 · TDD, BDD y ATDD](11-TDD-BDD-ATDD)
+- [12 · Seguridad del código](12-Seguridad-del-codigo)
 
 **Referencia**
 

@@ -109,3 +109,47 @@
 **Prueba unitaria:** prueba que revisa una pieza pequeña del código por separado.
 
 **Value Object:** objeto que representa un valor, como una edad o un nombre, y sabe compararse con otros.
+
+## Términos de la actividad 2.2
+
+**ATDD:** desarrollo guiado por pruebas de aceptación, escritas junto con el cliente.
+
+**BDD:** desarrollo guiado por comportamiento, con escenarios en lenguaje natural.
+
+**Clean as You Code:** enfoque de SonarCloud que exige que el código nuevo esté limpio, sin bloquear por los problemas antiguos.
+
+**Cucumber:** herramienta que ejecuta escenarios escritos en Gherkin.
+
+**DAST:** pruebas de seguridad que atacan la aplicación mientras funciona.
+
+**Dependencia transitiva:** librería que llega al proyecto porque otra librería la necesita.
+
+**DevSecOps:** integrar la seguridad dentro del pipeline de CI/CD.
+
+**.dockerignore:** lista de archivos que Docker no debe copiar a la imagen.
+
+**Exploit:** código que aprovecha una vulnerabilidad. *Proof of concept* significa que ya existe uno de ejemplo.
+
+**Gherkin:** lenguaje de los archivos `.feature`, con Feature, Scenario, Given, When y Then.
+
+**Mínimo privilegio:** dar a cada usuario o proceso solo los permisos que necesita.
+
+**npm ci:** instala exactamente las versiones del `package-lock.json`.
+
+**Quality gate:** semáforo de SonarCloud que aprueba o rechaza el código.
+
+**Revocar:** desactivar un token para que deje de funcionar.
+
+**SAST:** pruebas de seguridad que revisan el código sin ejecutarlo.
+
+**SCA:** análisis de las librerías de terceros que usa un proyecto.
+
+**Security Hotspot:** parte del código que una herramienta no puede evaluar sola y pide revisión humana.
+
+**Snyk:** servicio que analiza dependencias, contenedores y código en busca de vulnerabilidades.
+
+**SonarCloud:** servicio que analiza la calidad y la seguridad del código.
+
+**Step definitions:** código que conecta cada frase de un `.feature` con una acción.
+
+**TDD:** desarrollo guiado por pruebas: primero la prueba, después el código. Ciclo rojo, verde y refactor.
